@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI &amp; DevTools Weekly — Curated Directory</title>
+  <meta name="description" content="The best new Show HN launches and breakout open-source AI &amp; developer tools, curated automatically every week." />
+  <link rel="alternate" type="application/rss+xml" title="AI &amp; DevTools Weekly RSS" href="feed.xml" />
+  <style>
+    :root {
+      --bg: #0b1020; --surface: #131a2e; --surface-2: #19233d; --border: #263354;
+      --text: #eef2ff; --muted: #9aa8c7; --accent: #6366f1; --cyan: #22d3ee; --green: #34d399;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top left, #172142 0%, var(--bg) 45%); color: var(--text); line-height: 1.5;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 24px 20px 48px; }
+    header { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; margin-bottom: 24px; border-bottom: 1px solid var(--border); padding-bottom: 20px; }
+    h1 { margin: 0 0 6px; font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -0.02em; }
+    .tagline { margin: 0; color: var(--muted); max-width: 640px; }
+    .btn { display: inline-block; padding: 9px 15px; border-radius: 10px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; align-items: center; }
+    .search { flex: 1 1 240px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 0.92rem; }
+    .tab { padding: 8px 14px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--muted); cursor: pointer; font-weight: 600; font-size: 0.85rem; }
+    .tab.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .sponsor { background: linear-gradient(135deg, rgba(99,102,241,0.16), var(--surface)); border: 1px solid rgba(99,102,241,0.45); border-radius: 14px; padding: 16px 20px; margin-bottom: 20px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; }
+    .sponsor h2 { margin: 0 0 4px; font-size: 1.05rem; }
+    .sponsor p { margin: 0; color: var(--muted); font-size: 0.88rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 14px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+    .card:hover { border-color: var(--accent); }
+    .card-top { display: flex; justify-content: space-between; gap: 8px; align-items: flex-start; }
+    .kind { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; padding: 3px 8px; border-radius: 999px; }
+    .kind.show_hn { background: rgba(34,211,238,0.14); color: #a5f3fc; }
+    .kind.github { background: rgba(52,211,153,0.14); color: var(--green); }
+    .stat { font-size: 0.82rem; font-weight: 600; color: var(--muted); white-space: nowrap; }
+    .card a.title { color: var(--text); text-decoration: none; font-weight: 700; font-size: 1rem; }
+    .card a.title:hover { color: #a5b4fc; }
+    .desc { margin: 0; color: var(--muted); font-size: 0.88rem; flex: 1; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .tag { font-size: 0.72rem; padding: 2px 8px; border-radius: 999px; background: var(--surface-2); color: var(--muted); border: 1px solid var(--border); }
+    .footer { margin-top: 28px; color: var(--muted); font-size: 0.82rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>AI &amp; DevTools Weekly</h1>
+        <p class="tagline">The best new Show HN launches and breakout open-source AI &amp; developer tools, curated automatically every week.</p>
+      </div>
+      <a class="btn" href="https://hetrickg123.github.io/ai-devtools-weekly/feed.xml">Subscribe Weekly</a>
+    </header>
+
+    <section class="sponsor">
+      <div>
+        <h2>Featured Slot — Reach builders shipping with AI &amp; DevTools</h2>
+        <p>Sponsor a featured slot in the weekly digest and pin your tool at the top of the directory.</p>
+      </div>
+      <a class="btn" href="https://github.com/Hetrickg123/ai-devtools-weekly/issues/new?title=Sponsor+Inquiry">Reserve a sponsor slot</a>
+    </section>
+
+    <div class="controls">
+      <input id="search" class="search" type="search" placeholder="Search tools, repos, or languages..." />
+      <button class="tab active" data-filter="all" type="button">All (24)</button>
+      <button class="tab" data-filter="show_hn" type="button">Show HN (12)</button>
+      <button class="tab" data-filter="github" type="button">GitHub Breakouts (12)</button>
+    </div>
+
+    <div id="grid" class="grid"></div>
+    <p class="footer">Last updated 2026-12-28 20:17 UTC · Generated automatically from Hacker News Algolia API &amp; GitHub Search API.</p>
+  </div>
+
+  <script>
+    const ITEMS = [{"kind": "show_hn", "title": "Show HN: Tracking HN sentiment on AI labs and their models", "url": "https://www.adriankrebs.ch/hn-lab-sentiment/", "discussion_url": "https://news.ycombinator.com/item?id=51026332", "points": 498, "comments": 246, "author": "hubraumhugo", "created_at": "2026-12-23", "summary": "498 pts · 246 comments on Show HN", "tags": ["Show HN"]}, {"kind": "show_hn", "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB", "url": "https://github.com/erfanzar/inferrex", "discussion_url": "https://news.ycombinator.com/item?id=51022963", "points": 338, "comments": 109, "author": "erfanzar", "created_at": "2026-12-23", "summary": "338 pts · 109 comments on Show HN", "tags": ["Show HN"]}, {"kind": "show_hn", "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)", "url": "https://github.com/thom-heinrich/piratecontextprotocol", "discussion_url": "https://news.ycombinator.com/item?id=51012583", "points": 198, "comments": 7, "author": "thomheinrich", "created_at": "2026-12-22", "summary": "198 pts · 7 comments on Show HN", "tags": ["Show HN"]}, {"kind": "show_hn", "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals", "url": "https://github.com/day50-dev/unrefuse", "discussion_url": "https://news.ycombinator.com/item?id=51001491", "points": 144, "comments": 28, "author": "kristopolous", "created_at": "2026-12-22", "summary": "144 pts · 28 comments on Show HN", "tags": ["Show HN"]}, {"kind": "show_hn", "title": "Show HN: Open-source Pixel Art games harness", "url": "https://pixelart.studio/", "discussion_url": "https://news.ycombinator.com/item?id=51048456", "points": 101, "comments": 61, "author": "legocoder", "created_at": "2026-12-25", "summary": "101 pts · 61 comments on Show HN", "tags": ["Show HN"]}, {"kind": "show_hn", "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive", "url": "https://github.com/manurueda/dardo", "discussion_url": "https://news.ycombinator.com/item?id=51011192", "points": 97, "comments": 57, "author": "manurueda", "created_at": "2026-12-22", "summary": "97 pts · 57 comments on Show HN", "tags": ["Show HN"]}, {"kind": "show_hn", "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control", "url": "https://apollo.rokas.dev/", "discussion_url": "https://news.ycombinator.com/item?id=51006898", "points": 77, "comments": 39, "author": "prototo3", "created_at": "2026-12-22", "summary": "77 pts · 39 comments on Show HN", "tags": ["Show HN"]}, {"kind": "show_hn", "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview", "url": "https://github.com/ErikHellman/kiri/", "discussion_url": "https://news.ycombinator.com/item?id=51051509", "points": 61, "comments": 61, "author": "ehellman", "created_at": "2026-12-25", "summary": "61 pts · 61 comments on Show HN", "tags": ["Show HN"]}, {"kind": "show_hn", "title": "Show HN: Cubicles", "url": "https://karimmaassen.com/cubicles/", "discussion_url": "https://news.ycombinator.com/item?id=51021826", "points": 54, "comments": 28, "author": "karimmaassen", "created_at": "2026-12-23", "summary": "54 pts · 28 comments on Show HN", "tags": ["Show HN"]}, {"kind": "show_hn", "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP", "url": "https://microsprite.com/", "discussion_url": "https://news.ycombinator.com/item?id=51051388", "points": 52, "comments": 14, "author": "mighil", "created_at": "2026-12-25", "summary": "52 pts · 14 comments on Show HN", "tags": ["Show HN"]}, {"kind": "show_hn", "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time", "url": "https://news.ycombinator.com/item?id=51003559", "discussion_url": "https://news.ycombinator.com/item?id=51003559", "points": 49, "comments": 16, "author": "jansan", "created_at": "2026-12-22", "summary": "49 pts · 16 comments on Show HN", "tags": ["Show HN"]}, {"kind": "show_hn", "title": "Show HN: Elaris – A UX focused browser powered by Ladybird", "url": "https://www.elarisbrowser.com/", "discussion_url": "https://news.ycombinator.com/item?id=51029005", "points": 47, "comments": 10, "author": "theoslater", "created_at": "2026-12-23", "summary": "47 pts · 10 comments on Show HN", "tags": ["Show HN"]}, {"kind": "github", "title": "walidboulanouar/freefall", "url": "https://github.com/walidboulanouar/freefall", "stars": 46186, "forks": 7557, "language": "Python", "created_at": "2026-12-15", "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.", "tags": ["Python", "ai-agent", "claude", "computer-use"]}, {"kind": "github", "title": "the-shop/mitnc", "url": "https://github.com/the-shop/mitnc", "stars": 25806, "forks": 738, "language": "Multi", "created_at": "2026-12-19", "summary": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating", "tags": ["Multi"]}, {"kind": "github", "title": "yetone/alma", "url": "https://github.com/yetone/alma", "stars": 7652, "forks": 1177, "language": "Go", "created_at": "2026-12-24", "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android", "tags": ["Go"]}, {"kind": "github", "title": "lymvista/DeskDive", "url": "https://github.com/lymvista/DeskDive", "stars": 6871, "forks": 771, "language": "Rust", "created_at": "2026-12-15", "summary": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.", "tags": ["Rust", "claude-code", "codex", "computer-use"]}, {"kind": "github", "title": "Bndrwe/bob", "url": "https://github.com/Bndrwe/bob", "stars": 4582, "forks": 420, "language": "Python", "created_at": "2026-12-18", "summary": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.", "tags": ["Python", "3d", "agents", "ai-agents"]}, {"kind": "github", "title": "PycKamil/skyfall", "url": "https://github.com/PycKamil/skyfall", "stars": 3252, "forks": 257, "language": "Swift", "created_at": "2026-12-19", "summary": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.", "tags": ["Swift", "ai", "apple-silicon", "computer-use"]}, {"kind": "github", "title": "SirilLM/siri-llm", "url": "https://github.com/SirilLM/siri-llm", "stars": 2905, "forks": 330, "language": "JavaScript", "created_at": "2026-12-16", "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型", "tags": ["JavaScript"]}, {"kind": "github", "title": "TiElixir/blender-anything", "url": "https://github.com/TiElixir/blender-anything", "stars": 2695, "forks": 231, "language": "Python", "created_at": "2026-12-16", "summary": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.", "tags": ["Python", "3d-reconstruction", "agent-skills", "blender"]}, {"kind": "github", "title": "superdesk-one/superdesk", "url": "https://github.com/superdesk-one/superdesk", "stars": 2049, "forks": 1, "language": "Multi", "created_at": "2026-12-20", "summary": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts", "tags": ["Multi", "ai-agents", "aster", "binance"]}, {"kind": "github", "title": "yushu-ing/MacOverseas", "url": "https://github.com/yushu-ing/MacOverseas", "stars": 1995, "forks": 137, "language": "Swift", "created_at": "2026-12-16", "summary": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)", "tags": ["Swift", "appkit", "apple-intelligence", "apple-maps"]}, {"kind": "github", "title": "Sudhendra/pretrain-index", "url": "https://github.com/Sudhendra/pretrain-index", "stars": 1831, "forks": 478, "language": "TypeScript", "created_at": "2026-12-19", "summary": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP", "tags": ["TypeScript", "ai-agents", "cloudflare-pages", "foundation-models"]}, {"kind": "github", "title": "pingdotgg/t3os", "url": "https://github.com/pingdotgg/t3os", "stars": 1749, "forks": 131, "language": "Python", "created_at": "2026-12-21", "summary": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.", "tags": ["Python", "ai-agents", "autoinstall", "claude-code"]}];
+    let activeFilter = "all";
+    const grid = document.getElementById("grid");
+    const search = document.getElementById("search");
+
+    function esc(s) {
+      return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+    }
+
+    function render() {
+      const q = search.value.trim().toLowerCase();
+      const filtered = ITEMS.filter(it => {
+        if (activeFilter !== "all" && it.kind !== activeFilter) return false;
+        if (!q) return true;
+        return (it.title + " " + it.summary + " " + (it.tags || []).join(" ")).toLowerCase().includes(q);
+      });
+      if (!filtered.length) {
+        grid.innerHTML = '<p style="color:#9aa8c7">No items match your filter.</p>';
+        return;
+      }
+      grid.innerHTML = filtered.map(it => {
+        const badge = it.kind === "github" ? "GitHub" : "Show HN";
+        const stat = it.kind === "github" ? (it.stars || 0).toLocaleString() + " ★" : (it.points || 0) + " pts";
+        const tags = (it.tags || []).map(t => '<span class="tag">' + esc(t) + '</span>').join("");
+        const extra = it.discussion_url ? '<a class="tag" style="text-decoration:none;color:#a5b4fc" href="' + esc(it.discussion_url) + '" target="_blank" rel="noopener">HN Thread</a>' : "";
+        return '<article class="card">' +
+          '<div class="card-top"><span class="kind ' + esc(it.kind) + '">' + badge + '</span><span class="stat">' + stat + '</span></div>' +
+          '<a class="title" href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.title) + '</a>' +
+          '<p class="desc">' + esc(it.summary || "") + '</p>' +
+          '<div class="tags">' + tags + extra + '</div>' +
+        '</article>';
+      }).join("");
+    }
+
+    document.querySelectorAll(".tab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeFilter = btn.getAttribute("data-filter");
+        render();
+      });
+    });
+    search.addEventListener("input", render);
+    render();
+  </script>
+</body>
+</html>
