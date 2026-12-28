@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>AI &amp; DevTools Weekly</title>
+    <link>https://hetrickg123.github.io/ai-devtools-weekly/</link>
+    <description>The best new Show HN launches and breakout open-source AI &amp; developer tools, curated automatically every week.</description>
+    <lastBuildDate>Mon, 28 Dec 2026 20:17:53 +0000</lastBuildDate>
+    <item>
+      <title>Show HN: Tracking HN sentiment on AI labs and their models</title>
+      <link>https://www.adriankrebs.ch/hn-lab-sentiment/</link>
+      <guid isPermaLink="true">https://www.adriankrebs.ch/hn-lab-sentiment/</guid>
+      <category>Show HN</category>
+      <description>498 pts · 246 comments on Show HN</description>
+    </item>
+    <item>
+      <title>Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
+      <link>https://github.com/erfanzar/inferrex</link>
+      <guid isPermaLink="true">https://github.com/erfanzar/inferrex</guid>
+      <category>Show HN</category>
+      <description>338 pts · 109 comments on Show HN</description>
+    </item>
+    <item>
+      <title>Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)</title>
+      <link>https://github.com/thom-heinrich/piratecontextprotocol</link>
+      <guid isPermaLink="true">https://github.com/thom-heinrich/piratecontextprotocol</guid>
+      <category>Show HN</category>
+      <description>198 pts · 7 comments on Show HN</description>
+    </item>
+    <item>
+      <title>Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals</title>
+      <link>https://github.com/day50-dev/unrefuse</link>
+      <guid isPermaLink="true">https://github.com/day50-dev/unrefuse</guid>
+      <category>Show HN</category>
+      <description>144 pts · 28 comments on Show HN</description>
+    </item>
+    <item>
+      <title>Show HN: Open-source Pixel Art games harness</title>
+      <link>https://pixelart.studio/</link>
+      <guid isPermaLink="true">https://pixelart.studio/</guid>
+      <category>Show HN</category>
+      <description>101 pts · 61 comments on Show HN</description>
+    </item>
+    <item>
+      <title>Show HN: Dardo, a super fast open source Rust reimplementation of Skydive</title>
+      <link>https://github.com/manurueda/dardo</link>
+      <guid isPermaLink="true">https://github.com/manurueda/dardo</guid>
+      <category>Show HN</category>
+      <description>97 pts · 57 comments on Show HN</description>
+    </item>
+    <item>
+      <title>Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control</title>
+      <link>https://apollo.rokas.dev/</link>
+      <guid isPermaLink="true">https://apollo.rokas.dev/</guid>
+      <category>Show HN</category>
+      <description>77 pts · 39 comments on Show HN</description>
+    </item>
+    <item>
+      <title>Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview</title>
+      <link>https://github.com/ErikHellman/kiri/</link>
+      <guid isPermaLink="true">https://github.com/ErikHellman/kiri/</guid>
+      <category>Show HN</category>
+      <description>61 pts · 61 comments on Show HN</description>
+    </item>
+    <item>
+      <title>Show HN: Cubicles</title>
+      <link>https://karimmaassen.com/cubicles/</link>
+      <guid isPermaLink="true">https://karimmaassen.com/cubicles/</guid>
+      <category>Show HN</category>
+      <description>54 pts · 28 comments on Show HN</description>
+    </item>
+    <item>
+      <title>Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP</title>
+      <link>https://microsprite.com/</link>
+      <guid isPermaLink="true">https://microsprite.com/</guid>
+      <category>Show HN</category>
+      <description>52 pts · 14 comments on Show HN</description>
+    </item>
+    <item>
+      <title>Show HN: Hyvector – a modern SVG editor, released at the worst possible time</title>
+      <link>https://news.ycombinator.com/item?id=51003559</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51003559</guid>
+      <category>Show HN</category>
+      <description>49 pts · 16 comments on Show HN</description>
+    </item>
+    <item>
+      <title>Show HN: Elaris – A UX focused browser powered by Ladybird</title>
+      <link>https://www.elarisbrowser.com/</link>
+      <guid isPermaLink="true">https://www.elarisbrowser.com/</guid>
+      <category>Show HN</category>
+      <description>47 pts · 10 comments on Show HN</description>
+    </item>
+    <item>
+      <title>walidboulanouar/freefall</title>
+      <link>https://github.com/walidboulanouar/freefall</link>
+      <guid isPermaLink="true">https://github.com/walidboulanouar/freefall</guid>
+      <category>GitHub Breakout</category>
+      <description>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</description>
+    </item>
+    <item>
+      <title>the-shop/mitnc</title>
+      <link>https://github.com/the-shop/mitnc</link>
+      <guid isPermaLink="true">https://github.com/the-shop/mitnc</guid>
+      <category>GitHub Breakout</category>
+      <description>MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating</description>
+    </item>
+    <item>
+      <title>yetone/alma</title>
+      <link>https://github.com/yetone/alma</link>
+      <guid isPermaLink="true">https://github.com/yetone/alma</guid>
+      <category>GitHub Breakout</category>
+      <description>AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android</description>
+    </item>
+    <item>
+      <title>lymvista/DeskDive</title>
+      <link>https://github.com/lymvista/DeskDive</link>
+      <guid isPermaLink="true">https://github.com/lymvista/DeskDive</guid>
+      <category>GitHub Breakout</category>
+      <description>Native Rust alternative to OpenAI Skydive (&lt;= 25 MiB) for Linux, macOS &amp; Windows. &lt;6 ms capture, MCP for coding agents, instant takeover, any model.</description>
+    </item>
+    <item>
+      <title>Bndrwe/bob</title>
+      <link>https://github.com/Bndrwe/bob</link>
+      <guid isPermaLink="true">https://github.com/Bndrwe/bob</guid>
+      <category>GitHub Breakout</category>
+      <description>A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.</description>
+    </item>
+    <item>
+      <title>PycKamil/skyfall</title>
+      <link>https://github.com/PycKamil/skyfall</link>
+      <guid isPermaLink="true">https://github.com/PycKamil/skyfall</guid>
+      <category>GitHub Breakout</category>
+      <description>A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.</description>
+    </item>
+    <item>
+      <title>SirilLM/siri-llm</title>
+      <link>https://github.com/SirilLM/siri-llm</link>
+      <guid isPermaLink="true">https://github.com/SirilLM/siri-llm</guid>
+      <category>GitHub Breakout</category>
+      <description>Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型</description>
+    </item>
+    <item>
+      <title>TiElixir/blender-anything</title>
+      <link>https://github.com/TiElixir/blender-anything</link>
+      <guid isPermaLink="true">https://github.com/TiElixir/blender-anything</guid>
+      <category>GitHub Breakout</category>
+      <description>Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.</description>
+    </item>
+    <item>
+      <title>superdesk-one/superdesk</title>
+      <link>https://github.com/superdesk-one/superdesk</link>
+      <guid isPermaLink="true">https://github.com/superdesk-one/superdesk</guid>
+      <category>GitHub Breakout</category>
+      <description>AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts</description>
+    </item>
+    <item>
+      <title>yushu-ing/MacOverseas</title>
+      <link>https://github.com/yushu-ing/MacOverseas</link>
+      <guid isPermaLink="true">https://github.com/yushu-ing/MacOverseas</guid>
+      <category>GitHub Breakout</category>
+      <description>【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps &amp; iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)</description>
+    </item>
+    <item>
+      <title>Sudhendra/pretrain-index</title>
+      <link>https://github.com/Sudhendra/pretrain-index</link>
+      <guid isPermaLink="true">https://github.com/Sudhendra/pretrain-index</guid>
+      <category>GitHub Breakout</category>
+      <description>Markdown-first pre-training knowledge base &amp; lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API &amp; MCP</description>
+    </item>
+    <item>
+      <title>pingdotgg/t3os</title>
+      <link>https://github.com/pingdotgg/t3os</link>
+      <guid isPermaLink="true">https://github.com/pingdotgg/t3os</guid>
+      <category>GitHub Breakout</category>
+      <description>An OS for your agents. Pretty sloppy. Early alpha. Be careful.</description>
+    </item>
+  </channel>
+</rss>
